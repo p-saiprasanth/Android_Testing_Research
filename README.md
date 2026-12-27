@@ -15,6 +15,19 @@ The current checkout is a **benchmark artifact collection**, not a completed aut
 
 Each folder contains an APK, Android manifest, archived decompiled Java and archived Smali artifacts. The APKs and original application artifacts belong to the respective upstream benchmark projects. No independent claim is made to their authorship or copyright; review the upstream license terms before redistributing or modifying artifacts.
 
+## Reproduce artifact integrity checks (implemented)
+
+[`artifact_inventory.json`](artifact_inventory.json) records SHA-256 and sizes for the 16 artifacts in this repository's identified snapshot, plus upstream project references. These references do **not** establish exact download sources, release versions, or redistribution rights. The hashes demonstrate byte-for-byte consistency only, not safety, vulnerability coverage or performance. Review upstream license and attribution requirements before sharing these artifacts.
+
+From the repository root, run with Python 3 (no third-party packages):
+
+```bash
+python tooling/verify_artifacts.py
+python tooling/test_verify_artifacts.py
+```
+
+The verifier only reads and hashes explicitly listed files. It never installs, executes, extracts or contacts any service. Its unit tests use synthetic local files. At the snapshot baseline, 16 artifacts passed integrity verification, and six unit tests passed.
+
 ## Proposed methodology
 
 1. **Benchmark preparation:** record the source/version and expected vulnerability categories for each intentionally vulnerable app.
