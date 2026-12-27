@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "snapshot_commit": "cec3ba956f76b7938fb01902e3300528c274d400",
+  "snapshot_note": "SHA-256 fingerprints of the repository's existing artifacts. Upstream project references identify the likely projects, not verified download provenance or release versions. Integrity is not safety, license clearance, or vulnerability validation.",
+  "upstream_projects": {
+    "AndroGoat": {
+      "upstream": "https://github.com/satishpatnayak/AndroGoat",
+      "reference": "https://mas.owasp.org/MASTG/apps/android/MASTG-APP-0001/",
+      "upstream_license_note": "Exact license for this copy not verified."
+    },
+    "DIVA": {
+      "upstream": "https://github.com/payatu/diva-android",
+      "upstream_license_note": "Upstream source headers state GPL-3.0-or-later; verify exact artifact obligations."
+    },
+    "InjuredAndroid": {
+      "upstream": "https://github.com/B3nac/InjuredAndroid",
+      "upstream_license_note": "Upstream repository identifies Apache-2.0; verify exact artifact obligations."
+    },
+    "InsecureBankv2": {
+      "upstream": "https://github.com/dineshshetty/Android-InsecureBankv2",
+      "upstream_license_note": "Upstream repository identifies MIT; verify exact artifact obligations."
+    }
+  },
+  "artifacts": [
+    {
+      "path": "AndroGoat/AndroGoat.apk",
+      "size_bytes": 7100535,
+      "sha256": "3e6f6b538b82874dd94c0d8cdadd69ba54d49b59d2c7eb055073892e8a4fc0e0",
+      "git_blob_sha1": "01d1a98cd8a1a240a20731e2852dd9552068a658"
+    },
+    {
+      "path": "AndroGoat/AndroidManifest.xml",
+      "size_bytes": 7125,
+      "sha256": "4ce9cdd4c9bfd789914d477321080d71f600aab598d259ee8dbadca3e0be73dd",
+      "git_blob_sha1": "d2534d2feab8b98478e1bf5c11dd1759f8af7d5f"
+    },
+    {
+      "path": "AndroGoat/Java_Code.zip",
+      "size_bytes": 5884707,
+      "sha256": "fd085ee651deb28fd93b41c4291034d1953152613258e7ecd3632b84bf8b8e55",
+      "git_blob_sha1": "0df4ee775edb0de4f48b6c7963fe304f13f23c18"
+    },
+    {
+      "path": "AndroGoat/Smali_Code.zip",
+      "size_bytes": 12823891,
+      "sha256": "d741c76c43e7741c71931ad766fdf81fa5df2a6a4e6da9cd09eee96fdf652dc9",
+      "git_blob_sha1": "c21f256c3ea9c3181d7e0f2edfda74d132b261ba"
+    },
+    {
+      "path": "DIVA/AndroidManifest.xml",
+      "size_bytes": 3507,
+      "sha256": "da3d3f3d4ba2f58f4c94e8a81fd74f54f02923550a186eb652422fb5761f9234",
+      "git_blob_sha1": "373176d9ddccafde110683316411a4edd2f8c959"
+    },
+    {
+      "path": "DIVA/DIVA.apk",
+      "size_bytes": 1482936,
+      "sha256": "03cbc283164b45aa578fdf3e6b812a0587858885b158795539bdd3dc9d303359",
+      "git_blob_sha1": "dfc5bb262818c84cb57a65b5551adafbcd284f4d"
+    },
+    {
+      "path": "DIVA/Java_Code.zip",
+      "size_bytes": 1006792,
+      "sha256": "6249cb14b808d1170519f7eeb1a1645e0a81f10bbda8659bf37f0941a8d49542",
+      "git_blob_sha1": "cf2d04daf6e260be1ad5dd02533bd60f975d41d6"
+    },
+    {
+      "path": "DIVA/Smali_Code.zip",
+      "size_bytes": 2606909,
+      "sha256": "7ce270fa24874db80a1305270cc27206ecbd710e174eda98c2318490e1c2f698",
+      "git_blob_sha1": "fc1a885ff652622bcec692dede216c1de8dff64c"
+    },
+    {
+      "path": "InjuredAndroid/AndroidManifest.xml",
+      "size_bytes": 9594,
+      "sha256": "08f345e405c4c1c3a4097f19b1b261705da70ac30f428885355b92633aac2a11",
+      "git_blob_sha1": "faeed62c3ea7d6ca98ec7da8c0c7638bcbc37a0d"
+    },
+    {
+      "path": "InjuredAndroid/InjuredAndroid.apk",
+      "size_bytes": 24725001,
+      "sha256": "b6b8d2dbd7a428b7754e6e537ba5790c35a73253533454e0768dbf1520a7ed15",
+      "git_blob_sha1": "90a9abdbc5fe425041fe7cc372587875f3044c79"
+    },
+    {
+      "path": "InjuredAndroid/Java_Code.zip",
+      "size_bytes": 2352042,
+      "sha256": "63daa70db0748ebab8f514de2894f9c69a93a7a6a4879d66bfc72078308b9939",
+      "git_blob_sha1": "fb9b46583f7a93c4731ba6bdaee121207788a7b1"
+    },
+    {
+      "path": "InjuredAndroid/Smali_Code.zip",
+      "size_bytes": 4453145,
+      "sha256": "4c6b939ccbbf5cf3d60c110d065c43850dd99748c8f56cb095883904210a7d87",
+      "git_blob_sha1": "61d3f4c26b5e165ade6eb319c269a50c9bea67db"
+    },
+    {
+      "path": "InsecureBankv2/AndroidManifest.xml",
+      "size_bytes": 4291,
+      "sha256": "e1ac89d2837d8ab862e689b5ef55862f08a57303ebd270cdff21c4c061521eca",
+      "git_blob_sha1": "92c3324bd88d9916449f34fedb555e085e38ac49"
+    },
+    {
+      "path": "InsecureBankv2/InsecureBankv2.apk",
+      "size_bytes": 3462429,
+      "sha256": "b18af2a0e44d7634bbcdf93664d9c78a2695e050393fcfbb5e8b91f902d194a4",
+      "git_blob_sha1": "349ab1cb95ec4a4338afda8a7300540e4fd83ab3"
+    },
+    {
+      "path": "InsecureBankv2/Java_Code.zip",
+      "size_bytes": 3414940,
+      "sha256": "0664dc2307ab41afccb870088d6cc69769bfeebbfe3481af0209f17d434eb78e",
+      "git_blob_sha1": "4bc7c14db6ff2be8c8f36fa26eb769b4ceaa6590"
+    },
+    {
+      "path": "InsecureBankv2/Smali_Code.zip",
+      "size_bytes": 7614783,
+      "sha256": "9c4140ff68c478d8d662f2819fca39f706e81820316f873c24663d8c3321f6ea",
+      "git_blob_sha1": "c167c7b8d684df5c44fab78534ba28f3a0413b96"
+    }
+  ]
+}
